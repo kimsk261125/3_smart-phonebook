@@ -1,0 +1,17 @@
+{
+  "name": "상근이의 스마트 전화번호부",
+  "short_name": "스마트 전화번호부",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17233b",
+  "theme_color": "#17233b",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
